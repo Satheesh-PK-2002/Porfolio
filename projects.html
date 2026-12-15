@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects · Satheesh PK</title>
-  <meta name="description" content="Projects by Satheesh PK: enterprise Power BI, semantic models, AI agents, validation platforms, data-platform modernisation and production dashboards.">
+  <meta name="description" content="Projects by Satheesh PK: the International Sourcing Finance analytics suite, enterprise finance reporting, AI automation platforms and data-platform modernisation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,42 +23,156 @@
     <div class="mx-auto max-w-6xl px-5 py-16">
       <p class="eyebrow">Work</p>
       <h1 class="mt-3 text-4xl font-extrabold tracking-tight text-white md:text-5xl">Projects</h1>
-      <p class="mt-4 max-w-3xl text-lg text-slate-300">Enterprise analytics, AI automation and platform engineering at Walmart, plus the production dashboards and data migrations that came before. Walmart work is described without internal figures or data.</p>
-      <div class="mt-6 flex flex-wrap gap-3"><a class="btn-ghost" href="#walmart-work">Walmart projects (10)</a><a class="btn-ghost" href="#earlier-work">Earlier work (3)</a></div>
+      <p class="mt-4 max-w-3xl text-lg text-slate-300">Enterprise reporting I designed, built and own at Walmart – from the International Sourcing Finance suite to capital, controllership and segment reporting – plus the AI platforms that automate it. Described without internal figures or data.</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a class="btn-ghost" href="#sourcing">Sourcing Finance suite</a><a class="btn-ghost" href="#finance">Finance reporting</a>
+        <a class="btn-ghost" href="#ai">AI &amp; engineering</a><a class="btn-ghost" href="#earlier-work">Earlier work</a></div>
     </div>
   </section>
 
-  <section id="walmart-work" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-16">
-    <p class="eyebrow">Walmart · 2024 – present</p>
-    <h2 class="section-title">Enterprise finance analytics &amp; AI</h2>
-    <div class="mt-10 grid gap-8 lg:grid-cols-2">
+  <!-- 1. SOURCING FINANCE SUITE -->
+  <section id="sourcing" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-16">
+    <p class="eyebrow">Flagship · Walmart International Sourcing</p>
+    <h2 class="section-title">Sourcing Finance analytics suite</h2>
+    <div class="suite reveal mt-10">
+      <div class="suite-head c-blue"><img class="big" src="assets/icons/white/bar-chart-3.svg" alt="">
+        <div class="relative">
+          <p class="proj-meta" style="color:#d1fae5">Semantic model · 8 reports · end-to-end ownership</p>
+          <h3 class="mt-2 text-2xl font-extrabold text-white">One governed source of truth for sourcing finance</h3>
+          <p class="mt-3 text-slate-100">I designed and built the Sourcing Finance semantic model that powers every sourcing report, then delivered the full report suite on top of it – from executive financial details to item-level views for each market. Every dashboard was prototyped in interactive HTML first, so requirements were agreed before a single visual was built.</p>
+          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span><span class="tech"><img src="assets/logos/html.svg" alt="">HTML prototyping</span></div>
+        </div>
+        <div class="relative grid grid-cols-2 gap-3 self-center">
+          <div class="metric"><b>~87%</b><span>faster model refresh (2.5 h → 20 min)</span></div>
+          <div class="metric"><b>8</b><span>production reports built</span></div>
+          <div class="metric"><b>10</b><span>executive dashboards prototyped</span></div>
+          <div class="metric"><b>4</b><span>models reconciled to one truth</span></div>
+        </div>
+      </div>
+      <div class="report-grid">
+        <div class="report"><span class="icon"><img src="assets/icons/file-bar-chart.svg" alt=""></span><b>Sourcing Financial Details</b>
+          <span>Flagship report: Sales, NSC, IMU, Margin $/%, AUC, AUR, In-stock, YoY, bps and Plan vs Actual, with a self-service research tool.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/package.svg" alt=""></span><b>Sourcing Item-Level Dashboard</b>
+          <span>Item-level performance for detailed drill-down analysis on the shared sourcing model.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/target.svg" alt=""></span><b>FY27 AOP</b>
+          <span>Annual operating plan reporting for FY27, giving sourcing leadership a single view of the plan.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/globe.svg" alt=""></span><b>Mexico Financial Details</b>
+          <span>Market-level financial details for Mexico with multi-currency reporting.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/boxes.svg" alt=""></span><b>Canada Item-Level Details</b>
+          <span>Item-level performance for the Canada market on the shared sourcing model.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/store.svg" alt=""></span><b>Sam's Item-Level Details</b>
+          <span>Item-level performance for Sam's Club on the shared sourcing model.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/wallet.svg" alt=""></span><b>SG&amp;A &amp; Drive Values</b>
+          <span>SG&amp;A efficiency and value-driver tracking for sourcing operations.</span></div>
+        <div class="report"><span class="icon"><img src="assets/icons/trending-up.svg" alt=""></span><b>Sourcing Weekly Trends</b>
+          <span>Week-over-week sourcing performance trends, refreshed and released every week.</span></div>
+      </div>
+    </div>
+  </section>
 
-      <article id="sourcing" class="proj reveal scroll-mt-24">
-        <div class="cover c-blue"><img class="big" src="assets/icons/white/bar-chart-3.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/layers.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/html.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Flagship · Power BI &amp; semantic modelling</p>
-          <h3 class="proj-title">International Sourcing Finance analytics suite</h3>
-          <p>One trusted, fast view of sales, margin, cost and supplier performance across markets for sourcing finance leadership.</p>
-          <h4>What I did</h4><ul>
-            <li>Designed the Sourcing Finance semantic model as the single data foundation for all sourcing analytics, then re-engineered it to cut refresh from ~2.5 hours to ~20 minutes</li>
-            <li>Prototyped 10 executive dashboards in HTML (MPP, MM walk, cost savings, negotiated benefits, SG&amp;A efficiency, COO index, supplier reporting)</li>
-            <li>Built the Financial Details report: Sales, NSC, IMU, Margin $/%, AUC, AUR, In-stock, YoY, bps, Plan vs Actual + research tool</li>
-            <li>Item-level, multi-currency country and FY27 AOP reports; reconciliation across four models</li></ul>
-          <p class="impact">~87% faster model refresh, one governed source of truth and faster self-service answers; requirements agreed before build.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span><span class="tech"><img src="assets/icons/database.svg" alt="">SQL</span><span class="tech"><img src="assets/logos/html.svg" alt="">HTML</span><span class="tech"><img src="assets/logos/javascript.svg" alt="">JavaScript</span></div></div>
-      </article>
+  <!-- 2. FINANCE REPORTING PORTFOLIO -->
+  <section id="finance" class="scroll-mt-20 border-t border-line bg-panel/40">
+    <div class="mx-auto max-w-6xl px-5 py-16">
+      <p class="eyebrow">Walmart · enterprise finance</p>
+      <h2 class="section-title">Finance reporting portfolio</h2>
+      <p class="mt-3 max-w-3xl text-slate-400">Reports I built from scratch or re-engineered, and now own in production for capital, controllership, merchandising, marketing, supply chain and segment finance.</p>
+      <div class="mt-10 grid gap-8 lg:grid-cols-2">
+
+        <article id="capital" class="proj reveal scroll-mt-24">
+          <div class="cover c-amber"><img class="big" src="assets/icons/white/landmark.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/trending-up.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/sap.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Built from scratch · capital planning</p>
+            <h3 class="proj-title">Capital Reporting &amp; Glide Path</h3>
+            <ul>
+              <li>Built a new Capital Reporting report on a live SAP connection, replacing manual SAP file loads</li>
+              <li>Restructured hierarchy mapping, measures and pages for actuals, AOP, forecast and plan; delivered the FY27 SAP view and continued enhancements</li>
+              <li>Glide Path: moved the forecast source to a curated production dataset and own the report end to end</li></ul>
+            <p class="impact">Live, reliable capital numbers with no manual file handling.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/sap.svg" alt="">SAP</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span></div></div>
+        </article>
+
+        <article id="controllership" class="proj reveal scroll-mt-24">
+          <div class="cover c-blue"><img class="big" src="assets/icons/white/scale.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/receipt.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Controllership</p>
+            <h3 class="proj-title">Controllership P&amp;L</h3>
+            <ul>
+              <li>Designed and shipped a Membership research capability – total membership and other income – across legal-entity and management hierarchies</li>
+              <li>Took the enhancement from requirements to production</li></ul>
+            <p class="impact">Membership and other-income analysis now sits inside the controllership P&amp;L.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span></div></div>
+        </article>
+
+        <article id="private-brands" class="proj reveal scroll-mt-24">
+          <div class="cover c-violet"><img class="big" src="assets/icons/white/package.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/calendar-range.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Merchandising · weekly</p>
+            <h3 class="proj-title">Private Brands reporting</h3>
+            <ul>
+              <li>Own Private Brands weekly reporting end to end, with no missed release all year</li>
+              <li>Moved brand reporting to the 4-5-4 retail calendar across 2 dataflows, 3 semantic models and 5 reports</li>
+              <li>Moved two dependent dataflows into the semantic model, cutting refresh dependencies</li></ul>
+            <p class="impact">Retail-calendar-accurate brand numbers on a simpler, faster pipeline.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Dataflows</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span></div></div>
+        </article>
+
+        <article id="marketing" class="proj reveal scroll-mt-24">
+          <div class="cover c-rose"><img class="big" src="assets/icons/white/megaphone.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/line-chart.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Marketing finance · weekly</p>
+            <h3 class="proj-title">Marketing Finance Weekly</h3>
+            <ul>
+              <li>Added division trend, traffic vs spend and a spend view of Traffic, GMV and ROAS by paid and organic channel</li>
+              <li>Built Site and Marketplace vs AOP &amp; LY pages with one dynamic toggle and FY / quarter / custom-date filters</li>
+              <li>Restructured the backend to fix inflated measures; migrated the semantic model to a new workspace</li></ul>
+            <p class="impact">An accurate, flexible weekly view of marketing return, released every Monday.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span></div></div>
+        </article>
+
+        <article id="sc-mec" class="proj reveal scroll-mt-24">
+          <div class="cover c-teal"><img class="big" src="assets/icons/white/truck.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/calculator.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><span class="logo-tile"><img src="assets/icons/building-2.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Built from scratch · supply chain</p>
+            <h3 class="proj-title">Supply-chain month-end close</h3>
+            <ul>
+              <li>Designed the month-end close dashboard across distribution, regional and fulfilment networks</li>
+              <li>Built a standalone app that pulls live OneStream consolidation data with pre-calculated logic</li></ul>
+            <p class="impact">A faster close on live consolidation data instead of manual extracts.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/building-2.svg" alt="">OneStream</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span></div></div>
+        </article>
+
+        <article id="segment" class="proj reveal scroll-mt-24">
+          <div class="cover c-slate"><img class="big" src="assets/icons/white/network.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/shield-check.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
+          <div class="proj-body"><p class="proj-meta">All Walmart U.S. segments</p>
+            <h3 class="proj-title">Segment DST &amp; operations reporting</h3>
+            <ul>
+              <li>Build and support Segment DST for all segments: validation, reconciliation, controllership entries and issue resolution</li>
+              <li>Validated the DST 3.0 rebuild against DST 1.0 with dedicated variance views and reports</li>
+              <li>Month-end close for Store Ops, Total Ops, KPM, overhead and Fresh P&amp;L, plus the Ops financial package</li></ul>
+            <p class="impact">Reconciled, trusted segment numbers at every close.</p>
+            <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/shield-check.svg" alt="">RLS</span><span class="tech"><img src="assets/icons/database.svg" alt="">SQL</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. AI & ENGINEERING -->
+  <section id="ai" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-16">
+    <p class="eyebrow">Walmart · AI &amp; engineering</p>
+    <h2 class="section-title">Automation platforms &amp; modernisation</h2>
+    <div class="mt-10 grid gap-8 lg:grid-cols-2">
 
       <article id="mbr" class="proj reveal scroll-mt-24">
         <div class="cover c-violet"><img class="big" src="assets/icons/white/presentation.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/sparkles.svg" alt=""></div>
           <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/python.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/fastapi.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Flagship · Python, AI &amp; automation</p>
+        <div class="proj-body"><p class="proj-meta">Python · AI · in production</p>
           <h3 class="proj-title">Executive business-review automation platform</h3>
-          <p>A monthly ~35-page executive review was rebuilt by hand from dashboards and trackers. This platform generates it from data.</p>
-          <h4>What I did</h4><ul>
-            <li>Web platform that renders deck-ready pages from live Power BI data or uploaded trackers</li>
-            <li>Deterministic finance logic in code; AI only maps unfamiliar spreadsheets and drafts commentary</li>
-            <li>Verification layer that checks every AI-generated figure against source data before it reaches a slide</li>
-            <li>Automated test suites and browser checks gating every production release</li></ul>
+          <ul>
+            <li>Generates pages of the monthly ~35-page executive review from live Power BI data or uploaded trackers</li>
+            <li>Finance logic runs in code; AI maps unfamiliar spreadsheets and drafts commentary</li>
+            <li>Every AI-generated figure is verified against source data before it reaches a slide</li>
+            <li>Automated tests and browser checks gate every production release</li></ul>
           <p class="impact">Manual monthly page builds replaced by data-driven generation with built-in accuracy controls.</p>
           <div class="tech-list"><span class="tech"><img src="assets/logos/python.svg" alt="">Python</span><span class="tech"><img src="assets/logos/fastapi.svg" alt="">FastAPI</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/bot.svg" alt="">LLMs</span><span class="tech"><img src="assets/logos/playwright.svg" alt="">Playwright</span><span class="tech"><img src="assets/logos/githubactions.svg" alt="">CI/CD</span></div></div>
       </article>
@@ -66,43 +180,27 @@
       <article id="validation" class="proj reveal scroll-mt-24">
         <div class="cover c-teal"><img class="big" src="assets/icons/white/shield-check.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/brain-circuit.svg" alt=""></div>
           <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/bigquery.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/python.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Flagship · AI &amp; data quality</p>
+        <div class="proj-body"><p class="proj-meta">AI · data quality</p>
           <h3 class="proj-title">Veritas – AI-assisted validation platform</h3>
-          <p>Validating reports across Power BI, BigQuery and operational stores was manual and inconsistent between teams.</p>
-          <h4>What I did</h4><ul>
-            <li>Contributed to the implementation and adoption of the platform across the analytics team</li>
-            <li>Power BI dataset validation, BigQuery validation and operational-store validation</li>
-            <li>Cross-platform reconciliation with automated validation reporting</li>
+          <ul>
+            <li>Contributed to building and rolling out the platform across the analytics team</li>
+            <li>Power BI dataset, BigQuery and operational-store validation with cross-platform reconciliation</li>
             <li>Built the operational-store connector used by the finance AI toolkit</li></ul>
-          <p class="impact">Repeatable, evidence-based validation before release – fewer data defects reaching business users.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/python.svg" alt="">Python</span><span class="tech"><img src="assets/logos/bigquery.svg" alt="">BigQuery</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/database.svg" alt="">SQL</span><span class="tech"><img src="assets/icons/bot.svg" alt="">LLM agents</span></div></div>
+          <p class="impact">Repeatable, evidence-based validation before release – fewer defects reach business users.</p>
+          <div class="tech-list"><span class="tech"><img src="assets/logos/python.svg" alt="">Python</span><span class="tech"><img src="assets/logos/bigquery.svg" alt="">BigQuery</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/bot.svg" alt="">LLM agents</span></div></div>
       </article>
 
-      <article id="sparky" class="proj reveal scroll-mt-24">
+      <article id="agents" class="proj reveal scroll-mt-24">
         <div class="cover c-rose"><img class="big" src="assets/icons/white/sparkles.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/bot.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/javascript.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Generative AI · developer productivity</p>
-          <h3 class="proj-title">Sparky-BI – AI agent for Power BI custom visuals</h3>
-          <p>Custom visuals took analysts significant development time and specialist skills.</p>
-          <h4>What I did</h4><ul>
-            <li>Designed, built and published an AI agent that generates Power BI custom visuals from natural language</li>
-            <li>Published it to the internal agent marketplace for the wider analytics community</li>
-            <li>Ran a team session to demo its capabilities, walk through installation and gather feedback</li></ul>
-          <p class="impact">A faster report-development lifecycle and advanced visuals without hand-coding.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/icons/bot.svg" alt="">LLM agents</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/javascript.svg" alt="">JavaScript</span><span class="tech"><img src="assets/logos/python.svg" alt="">Python</span></div></div>
-      </article>
-
-      <article id="copilot-agents" class="proj reveal scroll-mt-24">
-        <div class="cover c-slate"><img class="big" src="assets/icons/white/file-bar-chart.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/shield-check.svg" alt=""></div>
           <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/copilot.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Copilot agents</p>
-          <h3 class="proj-title">Powerprint AI &amp; Authorization Gate</h3>
-          <p>Two Copilot agents that remove repetitive work for report developers and report users.</p>
-          <h4>What I did</h4><ul>
-            <li>Powerprint AI: auto-generates Power BI report pages with insights; phase 2 added multi-page selection, custom prompts and date filters</li>
-            <li>Authorization Gate: instantly verifies a user's report access; phase 2 added restriction-list and access-level checks</li></ul>
-          <p class="impact">Self-service answers for users and less manual dependency on the reporting team.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/copilot.svg" alt="">Copilot</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/powerautomate.svg" alt="">Power Automate</span><span class="tech"><img src="assets/icons/bot.svg" alt="">Prompt design</span></div></div>
+        <div class="proj-body"><p class="proj-meta">Generative AI · Bravo Award</p>
+          <h3 class="proj-title">AI agents for Power BI</h3>
+          <ul>
+            <li><b>Sparky-BI:</b> generates Power BI custom visuals from natural language; published to the internal agent marketplace and taught to the team</li>
+            <li><b>Powerprint AI:</b> auto-generates insight-led report pages with multi-page selection, custom prompts and date filters</li>
+            <li><b>Authorization Gate:</b> instantly confirms a user's report access and restriction status</li></ul>
+          <p class="impact">Faster report development and self-service answers; recognised with a Walmart Bravo Award.</p>
+          <div class="tech-list"><span class="tech"><img src="assets/logos/copilot.svg" alt="">Copilot Studio</span><span class="tech"><img src="assets/icons/bot.svg" alt="">LLM agents</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/javascript.svg" alt="">JavaScript</span></div></div>
       </article>
 
       <article id="modernisation" class="proj reveal scroll-mt-24">
@@ -110,74 +208,18 @@
           <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/sap.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/bigquery.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
         <div class="proj-body"><p class="proj-meta">Platform engineering</p>
           <h3 class="proj-title">Reporting platform modernisation</h3>
-          <p>An estate with overlapping dashboards, manual source files, legacy sources and slow refreshes.</p>
-          <h4>What I did</h4><ul>
+          <ul>
             <li>Rationalised 30 dashboards into a standardised estate</li>
-            <li>Replaced manual SAP extracts with a live SAP connection; leading the migration to BigQuery</li>
-            <li>Migrated store and forecast reporting to the next-generation data platform and curated production datasets</li>
-            <li>Folded two dataflows into the semantic model; moved brand reporting to the 4-5-4 calendar (2 dataflows, 3 models, 5 reports)</li></ul>
+            <li>Leading the source migration to BigQuery for cost and performance</li>
+            <li>Migrated store reporting to the next-generation enterprise data platform and handed it to the business</li></ul>
           <p class="impact">Fewer reports to maintain, fewer dependencies and faster, more reliable refreshes.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/sap.svg" alt="">SAP</span><span class="tech"><img src="assets/logos/bigquery.svg" alt="">BigQuery</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span><span class="tech"><img src="assets/icons/database.svg" alt="">SQL</span></div></div>
-      </article>
-
-      <article id="sc-mec" class="proj reveal scroll-mt-24">
-        <div class="cover c-teal"><img class="big" src="assets/icons/white/truck.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/calculator.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><span class="logo-tile"><img src="assets/icons/building-2.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Supply chain · month-end close</p>
-          <h3 class="proj-title">Supply-chain MEC dashboard &amp; live data app</h3>
-          <p>Month-end close needed one view of critical operational metrics across distribution and fulfilment networks.</p>
-          <h4>What I did</h4><ul>
-            <li>Designed and built the MEC dashboard from scratch across multiple consolidation-system cubes</li>
-            <li>Built a standalone app that fetches live consolidation data with pre-calculated logic</li></ul>
-          <p class="impact">A faster, simpler close process with live data instead of manual extracts.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/building-2.svg" alt="">OneStream</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span></div></div>
-      </article>
-
-      <article id="marketing" class="proj reveal scroll-mt-24">
-        <div class="cover c-violet"><img class="big" src="assets/icons/white/megaphone.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/line-chart.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/excel.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Marketing finance</p>
-          <h3 class="proj-title">Marketing finance performance reporting</h3>
-          <p>Weekly reporting for marketing finance on traffic, spend and return across Site and Marketplace.</p>
-          <h4>What I did</h4><ul>
-            <li>Division-level trend and traffic-vs-spend visuals; Traffic, GMV and ROAS by paid and organic channel</li>
-            <li>Site and Marketplace vs AOP &amp; LY pages with a single dynamic toggle and FY / quarter / custom-date filters</li>
-            <li>Restructured the backend to fix inflated measures; migrated the semantic model to a new workspace</li></ul>
-          <p class="impact">A more flexible, accurate weekly report, released on time every Monday.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span><span class="tech"><img src="assets/logos/excel.svg" alt="">Excel</span></div></div>
-      </article>
-
-      <article id="finance-reporting" class="proj reveal scroll-mt-24">
-        <div class="cover c-blue"><img class="big" src="assets/icons/white/landmark.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/building-2.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/sap.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Segment, operations &amp; controllership</p>
-          <h3 class="proj-title">Segment DST &amp; operations finance reporting</h3>
-          <p>Segment and operations financial reporting that every Walmart U.S. segment relies on – built and supported end to end.</p>
-          <h4>What I did</h4><ul>
-            <li>Build and support Segment DST for all segments: daily validation, reconciliation, controllership entries and issue resolution</li>
-            <li>Validated the DST 3.0 rebuild against DST 1.0 with dedicated variance views and reports</li>
-            <li>Month-end close for Store Ops, Total Ops, KPM, overhead and Fresh P&amp;L; Ops financial-package support</li>
-            <li>Restructured capital reporting hierarchies; added membership and other-income analysis to the controllership P&amp;L</li></ul>
-          <p class="impact">Reconciled, trusted segment numbers at every close and one consistent finance view for leadership.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/logos/sap.svg" alt="">SAP</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/shield-check.svg" alt="">RLS</span></div></div>
-      </article>
-
-      <article id="workflow" class="proj reveal scroll-mt-24">
-        <div class="cover c-slate"><img class="big" src="assets/icons/white/workflow.svg" alt=""><div class="badge-ico"><img src="assets/icons/white/mail.svg" alt=""></div>
-          <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerautomate.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/sharepoint.svg" alt=""></span><span class="logo-tile"><img src="assets/logos/teams.svg" alt=""></span></div></div>
-        <div class="proj-body"><p class="proj-meta">Workflow automation</p>
-          <h3 class="proj-title">Access &amp; reporting workflow automation</h3>
-          <p>Access requests, email routing and report distribution were handled manually by the reporting team.</p>
-          <h4>What I did</h4><ul>
-            <li>Access Mart: automatic replies to report-access requests with the right guidance for each report family</li>
-            <li>Outlook automation that classifies and forwards emails to the right team</li>
-            <li>Onboarded a new report into push-reporting and command-centre automation flows</li></ul>
-          <p class="impact">Faster responses for users and less manual triage for the team.</p>
-          <div class="tech-list"><span class="tech"><img src="assets/logos/powerautomate.svg" alt="">Power Automate</span><span class="tech"><img src="assets/logos/sharepoint.svg" alt="">SharePoint</span><span class="tech"><img src="assets/logos/teams.svg" alt="">Teams</span><span class="tech"><img src="assets/icons/mail.svg" alt="">Outlook</span></div></div>
+          <div class="tech-list"><span class="tech"><img src="assets/logos/bigquery.svg" alt="">BigQuery</span><span class="tech"><img src="assets/logos/sap.svg" alt="">SAP</span><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/database.svg" alt="">SQL</span></div></div>
       </article>
     </div>
+    <p class="also">Also: Power Automate access-request replies, segment email routing and push-reporting flows; RLS and access governance for operations reporting.</p>
   </section>
 
+  <!-- 4. EARLIER WORK -->
   <section id="earlier-work" class="scroll-mt-20 border-t border-line bg-panel/40">
     <div class="mx-auto max-w-6xl px-5 py-16">
       <p class="eyebrow">Before Walmart · 2022 – 2024</p>
@@ -198,7 +240,7 @@
           <div class="proj-body"><p class="proj-meta">AdamentNext</p>
             <h3 class="proj-title">Sales performance dashboard</h3>
             <p>Revenue, tax, freight and order KPIs, sales by category and territory, and order-to-ship-to-due date trends with year slicers.</p>
-            <p class="impact">Complete sales picture on one page, from headline KPIs to order-level trends.</p>
+            <p class="impact">The complete sales picture on one page, from headline KPIs to order-level trends.</p>
             <div class="tech-list"><span class="tech"><img src="assets/logos/powerbi.svg" alt="">Power BI</span><span class="tech"><img src="assets/icons/sigma.svg" alt="">DAX</span><span class="tech"><img src="assets/icons/table-2.svg" alt="">Power Query</span><span class="tech"><img src="assets/logos/excel.svg" alt="">Excel</span></div></div>
         </article>
       </div>
@@ -209,8 +251,8 @@
         <div class="proj-body"><p class="proj-meta">Dimiour (VDart) · 2024</p>
           <h3 class="proj-title">GovTech citizen-data migration</h3>
           <p>Migrated sensitive US citizen data – tax, finance, pet registration and mercantile licensing – from a legacy system to secure cloud infrastructure.</p>
-          <h4>What I did</h4><ul>
-            <li>Quality checks during and after migration; automated ETL scripts in SQL and Python</li>
+          <ul>
+            <li>Quality checks during and after migration; automated ETL in SQL and Python</li>
             <li>Trend and correlation analysis to surface risks; performance tuning to minimise downtime</li>
             <li>Stakeholder dashboards in Power BI; compliance with US regulations for sensitive data</li></ul>
           <p class="impact">100% data integrity and full compliance; service response times improved 25% and satisfaction rose 35%.</p>

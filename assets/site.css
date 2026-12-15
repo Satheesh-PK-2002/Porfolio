@@ -95,6 +95,26 @@ header { z-index: 60; }
 @media (min-width: 900px) { .wide { grid-template-columns: 1fr 1.4fr; } }
 .wide > img { width: 100%; height: 100%; object-fit: cover; min-height: 16rem; }
 .xp-logo { width: 4.5rem; height: 4.5rem; }
+
+/* flagship suite block + report tiles */
+.suite { overflow: hidden; border: 1px solid var(--line); border-radius: 1.75rem; background: var(--panel); }
+.suite-head { position: relative; display: grid; gap: 1.5rem; padding: 2rem; overflow: hidden; }
+@media (min-width: 900px) { .suite-head { grid-template-columns: 1.5fr 1fr; padding: 2.5rem; } }
+.suite-head > img.big { position: absolute; right: -2rem; top: -2rem; width: 16rem; height: 16rem; opacity: .14; }
+.metric { position: relative; border: 1px solid rgba(255,255,255,.22); background: rgba(11,16,32,.35); border-radius: 1rem; padding: 1rem 1.2rem; }
+.metric b { display: block; font-size: 1.8rem; font-weight: 800; color: #fff; line-height: 1.1; }
+.metric span { font-size: .85rem; color: #e2e8f0; }
+.report-grid { display: grid; gap: 1rem; padding: 1.5rem; grid-template-columns: repeat(1, minmax(0, 1fr)); }
+@media (min-width: 640px) { .report-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .report-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.report { display: flex; flex-direction: column; gap: .55rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: 1.1rem; background: #0f1730; }
+.report .icon { width: 2.5rem; height: 2.5rem; border-radius: .75rem; }
+.report .icon img { width: 1.3rem; height: 1.3rem; }
+.report b { color: #fff; font-size: .98rem; }
+.report span { color: #a8b3c7; font-size: .85rem; line-height: 1.5; }
+.also { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px dashed var(--line); font-size: .85rem; color: #94a3b8; }
+.award { display: flex; align-items: center; gap: 1rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--panel); }
+.award .icon { flex: none; }
 .logo-tile.logo-wide img { max-width: 90%; }             /* wide wordmarks need more room */
 .wide > .panel-cover { aspect-ratio: auto; min-height: 15rem; }
 .panel-cover > img.big { right: 50%; top: 50%; width: 13rem; height: 13rem; transform: translate(50%, -50%); opacity: .3; }
