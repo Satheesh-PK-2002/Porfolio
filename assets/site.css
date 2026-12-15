@@ -123,6 +123,13 @@ header { z-index: 60; }
 .kind-rebuilt { background: #7c9cff; color: #0b1020; }
 .kind-restructured { background: #fbbf24; color: #0b1020; }
 .kind-own { background: #cbd5e1; color: #0b1020; }
+
+/* organisation header band - identical for every employer */
+.org-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(124,156,255,.16), rgba(94,234,212,.08) 60%, transparent); }
+.org-name { font-size: 2rem; font-weight: 800; letter-spacing: -.02em; color: #fff; line-height: 1.15; }
+.org-role { margin-top: .2rem; color: #cbd5e1; }
+.org-when { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); }
 .logo-tile.logo-wide img { max-width: 90%; }             /* wide wordmarks need more room */
 .wide > .panel-cover { aspect-ratio: auto; min-height: 15rem; }
 .panel-cover > img.big { right: 50%; top: 50%; width: 13rem; height: 13rem; transform: translate(50%, -50%); opacity: .3; }
