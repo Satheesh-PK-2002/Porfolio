@@ -115,6 +115,14 @@ header { z-index: 60; }
 .also { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px dashed var(--line); font-size: .85rem; color: #94a3b8; }
 .award { display: flex; align-items: center; gap: 1rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--panel); }
 .award .icon { flex: none; }
+
+/* ownership labels: how much of a report is mine */
+.kind { display: inline-block; margin-right: .4rem; padding: .18rem .6rem; border-radius: 9999px; font-size: .7rem; font-weight: 700;
+  letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; }
+.kind-new { background: #5eead4; color: #0b1020; }
+.kind-rebuilt { background: #7c9cff; color: #0b1020; }
+.kind-restructured { background: #fbbf24; color: #0b1020; }
+.kind-own { background: #cbd5e1; color: #0b1020; }
 .logo-tile.logo-wide img { max-width: 90%; }             /* wide wordmarks need more room */
 .wide > .panel-cover { aspect-ratio: auto; min-height: 15rem; }
 .panel-cover > img.big { right: 50%; top: 50%; width: 13rem; height: 13rem; transform: translate(50%, -50%); opacity: .3; }
