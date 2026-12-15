@@ -6,7 +6,7 @@
     `<li><a class="nav-link${href === here ? " active" : ""}" href="${href}"${href === here ? ' aria-current="page"' : ""}>${label}</a></li>`).join("");
 
   document.getElementById("site-header").outerHTML = `
-  <header class="site-header sticky top-0 border-b border-line/70 bg-ink/85 backdrop-blur">
+  <header class="site-header sticky top-0">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3" aria-label="Main">
       <a href="index.html" class="text-lg font-extrabold tracking-tight text-white">Satheesh<span class="text-brand">.</span>PK</a>
       <button id="menu-btn" class="rounded-lg border border-line px-3 py-1.5 text-sm md:hidden" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -16,6 +16,15 @@
       </ul>
     </nav>
   </header>`;
+
+  // Transparent over the hero at the top, solid once scrolled; expose the nav height so the hero can sit behind it.
+  const header = document.querySelector(".site-header");
+  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+  const measure = () => document.documentElement.style.setProperty("--nav-h", `${header.offsetHeight}px`);
+  onScroll(); measure();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", measure);
+  window.addEventListener("load", measure);
 
   document.getElementById("site-footer").outerHTML = `
   <footer class="border-t border-line py-10">
