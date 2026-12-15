@@ -12,35 +12,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = { theme: { extend: {
-      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
-      colors: { ink: '#0b1020', panel: '#121a33', line: '#24304f', brand: '#7c9cff', mint: '#5eead4' } } } };
-  </script>
+  <script src="assets/tailwind-config.js"></script>
   <link rel="stylesheet" href="assets/site.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body class="bg-ink text-slate-200 font-sans antialiased">
 <a href="#main" class="skip-link">Skip to main content</a>
-
-<header class="sticky top-0 border-b border-line/70 bg-ink/85 backdrop-blur">
-  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3" aria-label="Main">
-    <a href="#top" class="text-lg font-extrabold tracking-tight text-white">Satheesh<span class="text-brand">.</span>PK</a>
-    <button id="menu-btn" class="rounded-lg border border-line px-3 py-1.5 text-sm md:hidden" aria-expanded="false" aria-controls="menu">Menu</button>
-    <ul id="menu" class="hidden gap-1 text-sm font-medium md:flex">
-      <li><a class="nav-link" href="#expertise">Expertise</a></li>
-      <li><a class="nav-link" href="#work">Walmart work</a></li>
-      <li><a class="nav-link" href="#portfolio">Dashboards</a></li>
-      <li><a class="nav-link" href="#experience">Experience</a></li>
-      <li><a class="nav-link" href="#skills">Skills</a></li>
-      <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+<div id="site-header"></div>
+<noscript><nav class="p-4 text-center"><a href="index.html">Home</a> · <a href="experience.html">Experience</a> · <a href="projects.html">Projects</a></nav></noscript>
 
 <main id="main">
   <!-- HERO -->
-  <section id="top" class="hero relative overflow-hidden">
+  <section class="hero relative overflow-hidden">
     <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-[1.4fr_1fr] md:py-24">
       <div class="reveal">
         <p class="eyebrow">Senior Analyst, Finance · Walmart</p>
@@ -52,10 +35,9 @@
           reporting – so leadership gets numbers that are accurate, on time and ready to act on.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="#work" class="btn-primary">View my work</a>
-          <a href="#portfolio" class="btn-ghost">Watch dashboard demos</a>
+          <a href="projects.html" class="btn-primary">View projects</a>
+          <a href="experience.html" class="btn-ghost">Experience</a>
           <a href="https://drive.google.com/file/d/1gmXp9cGnaJzMeyB_dxxtIWWNHcuZMgdy/view?usp=sharing" class="btn-ghost" target="_blank" rel="noopener">Résumé<span class="sr-only"> (opens in a new tab)</span></a>
-          <a href="https://www.linkedin.com/in/satheesh-pk-a9a2132ab" class="btn-ghost" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </div>
       <div class="reveal relative mx-auto w-64 md:w-80">
@@ -77,195 +59,98 @@
   </section>
 
   <!-- EXPERTISE -->
-  <section id="expertise" class="mx-auto max-w-6xl px-5 py-20">
+  <section class="mx-auto max-w-6xl px-5 py-20">
     <p class="eyebrow">Core expertise</p>
     <h2 class="section-title">Where I create value</h2>
     <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-      <article class="card reveal"><div class="icon" aria-hidden="true"></div><h3 class="card-title">Enterprise BI &amp; semantic modelling</h3>
+      <article class="card reveal"><div class="icon"><img src="assets/icons/bar-chart-3.svg" alt=""></div><h3 class="card-title">Enterprise BI &amp; semantic modelling</h3>
         <p>Centralised models, KPI frameworks and executive dashboards built for scale, performance and self-service.</p></article>
-      <article class="card reveal"><div class="icon" aria-hidden="true"></div><h3 class="card-title">Data-platform modernisation</h3>
-        <p>Source migrations (SAP live, BigQuery, curated datasets), rationalisation and refresh optimisation.</p></article>
-      <article class="card reveal"><div class="icon" aria-hidden="true"></div><h3 class="card-title">AI &amp; process automation</h3>
+      <article class="card reveal"><div class="icon"><img src="assets/icons/database-zap.svg" alt=""></div><h3 class="card-title">Data-platform modernisation</h3>
+        <p>Source migrations (live SAP, BigQuery, curated datasets), dashboard rationalisation and refresh optimisation.</p></article>
+      <article class="card reveal"><div class="icon"><img src="assets/icons/bot.svg" alt=""></div><h3 class="card-title">AI &amp; process automation</h3>
         <p>Generative-AI agents, validation platforms and workflow automation that remove manual reporting effort.</p></article>
-      <article class="card reveal"><div class="icon" aria-hidden="true"></div><h3 class="card-title">Finance domain</h3>
+      <article class="card reveal"><div class="icon"><img src="assets/icons/landmark.svg" alt=""></div><h3 class="card-title">Finance domain</h3>
         <p>P&amp;L, month-end close, AOP &amp; forecast, capital, controllership and sourcing margin analytics.</p></article>
     </div>
   </section>
 
-  <!-- WALMART CASE STUDIES -->
-  <section id="work" class="border-t border-line bg-panel/40">
+  <!-- FEATURED PROJECTS -->
+  <section class="border-t border-line bg-panel/40">
     <div class="mx-auto max-w-6xl px-5 py-20">
-      <p class="eyebrow">Walmart · selected work</p>
-      <h2 class="section-title">Flagship projects</h2>
-      <p class="mt-3 max-w-3xl text-slate-400">Described at a level that respects confidentiality – no internal figures, data or system details.</p>
-
-      <div class="mt-12 space-y-8">
-        <article class="case reveal">
-          <div class="case-head"><span class="tag">Power BI · Semantic model</span><h3 class="case-title">International Sourcing Finance analytics suite</h3></div>
-          <div class="case-grid">
-            <div><h4>Challenge</h4><p>Sourcing finance leadership needed one trusted, fast view of sales, margin, cost and supplier performance across markets – replacing fragmented reports.</p></div>
-            <div><h4>What I delivered</h4><ul>
-              <li>Designed and built the <strong>Sourcing Finance semantic model</strong> – the single, scalable foundation for all sourcing analytics</li>
-              <li>Prototyped <strong>10 executive dashboards</strong> as interactive HTML mockups (MPP, MM walk, cost savings, negotiated benefits, SG&amp;A efficiency, COO index, supplier reporting) to lock requirements before build</li>
-              <li>Owned the flagship <strong>Financial Details</strong> report end to end: Sales, NSC, IMU, Margin $/%, AUC, AUR, In-stock, YoY, bps and Plan vs Actual, plus a self-service research tool across market, brand, channel, supplier, COO and merchant hierarchy</li>
-              <li>Shipped item-level, multi-currency country and FY27 AOP reports; reconciled four models to eliminate variances</li></ul></div>
-            <div><h4>Impact</h4><p>One governed source of truth for sourcing finance, faster self-service answers for leadership, and requirements agreed before build through prototype-first delivery.</p></div>
-          </div>
-          <p class="stack">Power BI · DAX · Semantic modelling · Power Query · HTML/JS prototyping · Data reconciliation</p>
-        </article>
-
-        <article class="case reveal">
-          <div class="case-head"><span class="tag">Python · AI · Automation</span><h3 class="case-title">Executive business-review automation platform</h3></div>
-          <div class="case-grid">
-            <div><h4>Challenge</h4><p>A monthly ~35-page executive business review was rebuilt manually from dashboards and trackers – slow, repetitive and prone to error.</p></div>
-            <div><h4>What I delivered</h4><ul>
-              <li>A web platform that renders deck-ready pages directly from live Power BI data or uploaded trackers</li>
-              <li>Deterministic finance logic in code; AI used only to map unfamiliar spreadsheets and draft commentary</li>
-              <li>A verification layer that checks every AI-generated figure against source data before it reaches a slide</li>
-              <li>Automated test suites and browser checks gating each production release through CI/CD</li></ul></div>
-            <div><h4>Impact</h4><p>Manual monthly page builds replaced by data-driven generation with built-in accuracy controls and auditable releases.</p></div>
-          </div>
-          <p class="stack">Python · FastAPI · Power BI · LLMs · Playwright · CI/CD</p>
-        </article>
-
-        <article class="case reveal">
-          <div class="case-head"><span class="tag">AI · Data quality</span><h3 class="case-title">AI-assisted data validation platform</h3></div>
-          <div class="case-grid">
-            <div><h4>Challenge</h4><p>Validating reports across Power BI, BigQuery and operational data stores was manual, slow and inconsistent between teams.</p></div>
-            <div><h4>What I delivered</h4><ul>
-              <li>Contributed to the build and adoption of an AI-assisted validation platform for the analytics team</li>
-              <li>Power BI dataset validation, BigQuery validation and operational-store validation</li>
-              <li>Cross-platform reconciliation with automated validation reporting</li>
-              <li>Built a data connector for operational-store sources used by the finance AI toolkit</li></ul></div>
-            <div><h4>Impact</h4><p>Repeatable, evidence-based validation before release – fewer data defects reaching business users.</p></div>
-          </div>
-          <p class="stack">Python · BigQuery · Power BI · LLM agents · Reconciliation</p>
-        </article>
-
-        <article class="case reveal">
-          <div class="case-head"><span class="tag">Generative AI</span><h3 class="case-title">AI agents for Power BI development</h3></div>
-          <div class="case-grid">
-            <div><h4>Challenge</h4><p>Custom visuals and new report pages took analysts significant development time; report users waited on email for access answers.</p></div>
-            <div><h4>What I delivered</h4><ul>
-              <li>Designed, built and published an <strong>AI agent that generates Power BI custom visuals</strong> from natural language, published to the team's internal agent marketplace</li>
-              <li>An AI page generator that writes insight-led report pages – multi-page selection, custom prompts and date filtering</li>
-              <li>An access-intelligence assistant that instantly confirms report access and restriction status</li>
-              <li>Automated access-request responses, email triage and Power Automate push-reporting flows</li></ul></div>
-            <div><h4>Impact</h4><p>Faster report development, self-service answers for users and less manual support work for the team.</p></div>
-          </div>
-          <p class="stack">LLM agents · Copilot · Power Automate · Power Apps · Python</p>
-        </article>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div><p class="eyebrow">Featured</p><h2 class="section-title">Flagship projects</h2></div>
+        <a href="projects.html" class="btn-ghost">All projects</a>
       </div>
-
-      <h3 class="mt-16 text-2xl font-extrabold text-white">More delivery</h3>
-      <div class="mt-6 grid gap-5 md:grid-cols-2">
-        <article class="mini reveal"><h4>Reporting platform modernisation</h4><ul>
-          <li>Rationalised 30 dashboards into a standardised estate</li>
-          <li>Replaced manual SAP extracts with a live SAP connection; leading the migration to BigQuery for cost and performance</li>
-          <li>Folded two dependent dataflows into the semantic model – faster refresh, fewer dependencies</li>
-          <li>Moved brand reporting to the 4-5-4 retail calendar across 2 dataflows, 3 models and 5 reports</li></ul></article>
-        <article class="mini reveal"><h4>Supply-chain month-end close</h4><ul>
-          <li>Designed the month-end close dashboard covering critical metrics across distribution and fulfilment networks</li>
-          <li>Built a standalone application that fetches live financial-consolidation data with pre-calculated logic, streamlining close</li></ul></article>
-        <article class="mini reveal"><h4>Marketing finance performance</h4><ul>
-          <li>Division-level trend and traffic-vs-spend analytics; Traffic, GMV and ROAS by paid and organic channel</li>
-          <li>Site and Marketplace vs AOP &amp; LY pages, single dynamic toggle, fiscal year / quarter / custom-date filtering</li></ul></article>
-        <article class="mini reveal"><h4>Capital, P&amp;L &amp; controllership</h4><ul>
-          <li>Rebuilt capital reporting on live SAP with hierarchy remapping for actuals, AOP, forecast and plan</li>
-          <li>Membership &amp; other-income analysis in the controllership P&amp;L; Ops P&amp;L month-end, RLS and security governance</li></ul></article>
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <a href="projects.html#sourcing" class="proj reveal">
+          <div class="cover c-blue"><img class="big" src="assets/icons/white/bar-chart-3.svg" alt="">
+            <div class="badge-ico"><img src="assets/icons/white/layers.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt="Power BI"></span><span class="logo-tile"><img src="assets/logos/html.svg" alt="HTML"></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Walmart · Power BI</p><h3 class="proj-title">International Sourcing Finance analytics suite</h3>
+            <p>Semantic model, 10 prototyped executive dashboards and a self-service financial details report.</p></div></a>
+        <a href="projects.html#mbr" class="proj reveal">
+          <div class="cover c-violet"><img class="big" src="assets/icons/white/presentation.svg" alt="">
+            <div class="badge-ico"><img src="assets/icons/white/sparkles.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/python.svg" alt="Python"></span><span class="logo-tile"><img src="assets/logos/fastapi.svg" alt="FastAPI"></span><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt="Power BI"></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Walmart · Python &amp; AI</p><h3 class="proj-title">Executive business-review automation platform</h3>
+            <p>Deck pages generated from live data, with every AI figure verified against source before it reaches a slide.</p></div></a>
+        <a href="projects.html#validation" class="proj reveal">
+          <div class="cover c-teal"><img class="big" src="assets/icons/white/shield-check.svg" alt="">
+            <div class="badge-ico"><img src="assets/icons/white/brain-circuit.svg" alt=""></div>
+            <div class="stack-logos"><span class="logo-tile"><img src="assets/logos/bigquery.svg" alt="BigQuery"></span><span class="logo-tile"><img src="assets/logos/python.svg" alt="Python"></span></div></div>
+          <div class="proj-body"><p class="proj-meta">Walmart · AI &amp; data quality</p><h3 class="proj-title">Veritas – AI-assisted validation platform</h3>
+            <p>Power BI, BigQuery and operational-store validation with cross-platform reconciliation and automated reports.</p></div></a>
       </div>
     </div>
   </section>
 
-  <!-- PRE-WALMART PORTFOLIO WITH MEDIA -->
-  <section id="portfolio" class="mx-auto max-w-6xl px-5 py-20">
-    <p class="eyebrow">Dashboard portfolio</p>
-    <h2 class="section-title">Real dashboards I've built</h2>
-    <p class="mt-3 max-w-3xl text-slate-400">Walkthrough videos and screenshots from my manufacturing and analytics work.</p>
-    <div class="mt-10 grid gap-8 lg:grid-cols-2">
-      <article class="work reveal">
-        <button class="video" data-yt="PynE84UQm5E" aria-label="Play video: Production analytics dashboard walkthrough">
-          <img src="assets/work/production-dashboard.jpg" alt="Production analytics dashboard with production attainment, first-time yield, scrap and sales growth" loading="lazy" width="1280" height="651">
-          <span class="play" aria-hidden="true"></span>
-        </button>
-        <div class="p-6"><span class="tag">MRF Limited</span>
-          <h3 class="mt-3 text-xl font-bold text-white">Production analytics dashboard</h3>
-          <p class="mt-2 text-slate-300">Scheduled vs actual production, attainment, first-time yield, repair, scrap and changeover, with sales growth trends and drill-through by team, region, country, type, colour, size and category.</p>
-          <p class="mt-3 text-sm font-semibold text-mint">Outcome: 30% higher production and 40% less planning time</p></div>
-      </article>
-      <article class="work reveal">
-        <button class="video" data-yt="edG5tP06J_0" aria-label="Play video: Sales dashboard walkthrough">
-          <img src="assets/work/sales-dashboard.jpg" alt="Sales dashboard with revenue, tax, freight and order KPIs, sales by category and order date trends" loading="lazy" width="1128" height="574">
-          <span class="play" aria-hidden="true"></span>
-        </button>
-        <div class="p-6"><span class="tag">AdamentNext</span>
-          <h3 class="mt-3 text-xl font-bold text-white">Sales performance dashboard</h3>
-          <p class="mt-2 text-slate-300">Revenue, tax, freight and order KPIs, sales by category and territory, and order-to-ship-to-due date trends with year slicers.</p>
-          <a class="mt-3 inline-block text-sm font-semibold text-mint underline underline-offset-4" href="https://www.youtube.com/@p.k.satheesh7479" target="_blank" rel="noopener">More on my YouTube channel<span class="sr-only"> (opens in a new tab)</span></a></div>
-      </article>
+  <!-- EXPERIENCE AT A GLANCE -->
+  <section class="mx-auto max-w-6xl px-5 py-20">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div><p class="eyebrow">Career</p><h2 class="section-title">Experience at a glance</h2></div>
+      <a href="experience.html" class="btn-ghost">Full experience</a>
     </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="border-t border-line bg-panel/40">
-    <div class="mx-auto max-w-6xl px-5 py-20">
-      <p class="eyebrow">Career</p>
-      <h2 class="section-title">Experience</h2>
-      <ol class="timeline mt-12">
-        <li class="reveal">
-          <div class="when">Nov 2024 – Present</div>
-          <h3 class="role">Senior Analyst, Finance · <span class="org">Walmart</span></h3>
-          <ul>
-            <li><strong>Sourcing finance analytics:</strong> own the international sourcing reporting suite end to end – semantic model, financial details, item-level, multi-currency and AOP reports.</li>
-            <li><strong>Platform engineering:</strong> rationalised 30 dashboards, moved capital reporting to a live SAP connection, re-platformed sources to curated production datasets and lead the migration to BigQuery.</li>
-            <li><strong>Executive &amp; operational reporting:</strong> supply-chain month-end close, marketing finance weekly, capital, Ops P&amp;L and controllership P&amp;L for senior finance stakeholders.</li>
-            <li><strong>AI &amp; automation:</strong> built and published an AI agent for Power BI visuals, an AI report-page generator, an access-intelligence assistant and the executive business-review automation platform; contributed to the team's AI validation platform.</li>
-            <li><strong>Run &amp; govern:</strong> 100% on-time weekly production releases, partition refreshes, data-quality rulesets, RLS and access governance, month-end close and controllership validation.</li>
-          </ul>
-        </li>
-        <li class="reveal">
-          <div class="when">Apr 2024 – Nov 2024</div>
-          <h3 class="role">Data Analyst · <span class="org">Dimiour (Vdart)</span></h3>
-          <p class="mt-2 text-slate-400">GovTech – migration of sensitive US citizen data (tax, finance, pet registration, mercantile licensing) from a legacy system to secure cloud infrastructure.</p>
-          <ul>
-            <li>Ran quality checks during and after migration to guarantee data integrity and accuracy.</li>
-            <li>Built and maintained automated ETL scripts in SQL and Python; streamlined the workflow with Advanced Excel and Power BI.</li>
-            <li>Analysed historical trends and cross-dataset correlations to surface risks and improvements in the new system.</li>
-            <li>Optimised migration performance to minimise downtime; delivered stakeholder dashboards; complied with US regulations for sensitive data.</li>
-            <li><strong>Outcome:</strong> 100% data integrity and full compliance; service response times improved 25%, contributing to a 35% rise in service satisfaction.</li>
-          </ul>
-        </li>
-        <li class="reveal">
-          <div class="when">Aug 2022 – Dec 2023</div>
-          <h3 class="role">Data Analyst · <span class="org">MRF Limited</span></h3>
-          <p class="mt-2 text-slate-400">Production analytics for India's largest tyre manufacturer – production planning, cost optimisation, operational efficiency and sales performance.</p>
-          <ul>
-            <li>Integrated data from databases, Excel, CSV and JSON sources; built and maintained ETL in Power Query.</li>
-            <li>Developed DAX measures, dynamic user-selected measures and row-level security; configured on-premises gateways and scheduled refresh.</li>
-            <li>Tuned DAX and report performance to cut load times; applied trend analysis and predictive modelling for deeper insight.</li>
-            <li>Integrated Power BI with SharePoint and Microsoft Teams to distribute insights across the organisation.</li>
-            <li><strong>Outcome:</strong> 30% boost in production and 40% reduction in planning time, with lower costs and better regional sales performance.</li>
-          </ul>
-        </li>
-      </ol>
-      <div class="edu reveal mt-12">
-        <h3 class="role">B.Sc. Statistics · <span class="org">St. Joseph's College (Autonomous), Tiruchirappalli</span></h3>
-        <p class="when">2019 – 2022</p>
-      </div>
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+      <a href="experience.html#walmart" class="company reveal"><span class="logo-tile logo-wide"><img src="assets/logos/walmart.svg" alt="Walmart logo"></span>
+        <span><b class="block text-white">Senior Analyst, Finance</b><span class="text-sm text-slate-400">Walmart · Nov 2024 – Present</span></span></a>
+      <a href="experience.html#vdart" class="company reveal"><span class="logo-tile"><img src="assets/logos/vdart.png" alt="VDart logo"></span>
+        <span><b class="block text-white">Data Analyst</b><span class="text-sm text-slate-400">Dimiour (VDart) · Apr – Nov 2024</span></span></a>
+      <a href="experience.html#mrf" class="company reveal"><span class="logo-tile"><img src="assets/logos/mrf.png" alt="MRF logo"></span>
+        <span><b class="block text-white">Data Analyst</b><span class="text-sm text-slate-400">MRF Limited · Aug 2022 – Dec 2023</span></span></a>
     </div>
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="mx-auto max-w-6xl px-5 py-20">
-    <p class="eyebrow">Toolkit</p>
-    <h2 class="section-title">Skills</h2>
-    <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-      <div class="skill reveal"><h3>BI &amp; modelling</h3><p class="chips"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Semantic models</span><span>RLS</span><span>Custom visuals</span></p></div>
-      <div class="skill reveal"><h3>Data &amp; platforms</h3><p class="chips"><span>SQL</span><span>BigQuery</span><span>SAP</span><span>OneStream</span><span>Dataflows</span><span>Data warehousing</span></p></div>
-      <div class="skill reveal"><h3>Engineering</h3><p class="chips"><span>Python</span><span>Pandas</span><span>FastAPI</span><span>Playwright</span><span>Git &amp; CI/CD</span><span>HTML/JS</span></p></div>
-      <div class="skill reveal"><h3>AI &amp; automation</h3><p class="chips"><span>LLM agents</span><span>Copilot</span><span>Prompt design</span><span>Power Automate</span><span>Power Apps</span><span>Power Pages</span></p></div>
-      <div class="skill reveal"><h3>Finance</h3><p class="chips"><span>P&amp;L</span><span>Month-end close</span><span>AOP &amp; forecast</span><span>Capital</span><span>Controllership</span><span>Sourcing margin</span></p></div>
-      <div class="skill reveal"><h3>Analysis</h3><p class="chips"><span>Statistics</span><span>Reconciliation</span><span>Trend analysis</span><span>Predictive modelling</span><span>Advanced Excel</span></p></div>
+  <section id="skills" class="border-t border-line bg-panel/40">
+    <div class="mx-auto max-w-6xl px-5 py-20">
+      <p class="eyebrow">Toolkit</p>
+      <h2 class="section-title">Skills &amp; technologies</h2>
+      <div class="skill-grid mt-10">
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/powerbi.svg" alt=""></span><b>Power BI</b><small>BI &amp; modelling</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/sigma.svg" alt=""></span><b>DAX</b><small>BI &amp; modelling</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/table-2.svg" alt=""></span><b>Power Query</b><small>BI &amp; modelling</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/excel.svg" alt=""></span><b>Advanced Excel</b><small>BI &amp; modelling</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/database.svg" alt=""></span><b>SQL</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/bigquery.svg" alt=""></span><b>BigQuery</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/databricks.svg" alt=""></span><b>Databricks</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/pyspark.svg" alt=""></span><b>PySpark</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/python.svg" alt=""></span><b>Python</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/pandas.svg" alt=""></span><b>Pandas</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/numpy.svg" alt=""></span><b>NumPy</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/sap.svg" alt=""></span><b>SAP</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/building-2.svg" alt=""></span><b>OneStream</b><small>Data</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/powerautomate.svg" alt=""></span><b>Power Automate</b><small>Automation</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/workflow.svg" alt=""></span><b>Power Apps</b><small>Automation</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/copilot.svg" alt=""></span><b>Copilot</b><small>AI</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/bot.svg" alt=""></span><b>LLM agents</b><small>AI</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/fastapi.svg" alt=""></span><b>FastAPI</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/playwright.svg" alt=""></span><b>Playwright</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/git.svg" alt=""></span><b>Git</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/githubactions.svg" alt=""></span><b>CI/CD</b><small>Engineering</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/html.svg" alt=""></span><b>HTML</b><small>Prototyping</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/logos/javascript.svg" alt=""></span><b>JavaScript</b><small>Prototyping</small></div>
+        <div class="skill-tile reveal"><span class="logo-tile"><img src="assets/icons/line-chart.svg" alt=""></span><b>Statistics</b><small>Analysis</small></div>
+      </div>
     </div>
   </section>
 
@@ -284,10 +169,8 @@
   </section>
 </main>
 
-<footer class="border-t border-line py-8 text-center text-sm text-slate-400">
-  © <span id="year">2026</span> Satheesh PK
-</footer>
-
+<div id="site-footer"></div>
+<script src="assets/layout.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>

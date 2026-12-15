@@ -33,7 +33,6 @@ const observer = new IntersectionObserver((entries) => {
   }
 }, { threshold: 0.15 });
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-document.getElementById("year").textContent = new Date().getFullYear();
 
 // ---- click-to-play videos: the dashboard screenshot is the poster; YouTube loads only on click ------
 document.querySelectorAll("button.video").forEach((button) => {
