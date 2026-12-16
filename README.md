@@ -11,7 +11,7 @@ Static multi-page site, no build step:
 | `index.html` | Home: hero, career stats, expertise, flagship projects, skills, contact |
 | `experience.html` | Walmart, Dimiour (VDart) and MRF Limited, plus education |
 | `projects.html` | Projects grouped by employer, plus labelled sample dashboards |
-| `assets/` | `site.css`, `layout.js` (shared header/footer), `app.js`, images, logos, icons |
+| `assets/` | `site.css`, `layout.js` (shared header/footer), `app.js`, images, logos, icons, `Satheesh-PK-Resume.pdf` (linked from the home page Résumé button) |
 
 Built with HTML and Tailwind CSS (CDN). The sample dashboards are personal sample work, not employer work.
 
