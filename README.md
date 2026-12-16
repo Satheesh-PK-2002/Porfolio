@@ -15,6 +15,6 @@ Built with HTML and Tailwind CSS (CDN). The sample dashboards are personal sampl
 
 ## Publish with GitHub Pages
 Settings -> Pages -> Build and deployment -> Deploy from a branch -> `main` / `(root)` -> Save.
-The site appears at `https://satheesh-pk-2002.github.io/Porfolio/` within a minute or two.
+The site appears at `https://satheesh-pk-2002.github.io/Portfolio/` within a minute or two.
 
 The `og:image` in `index.html` is an absolute URL on that address. If the repo is renamed, update it.
