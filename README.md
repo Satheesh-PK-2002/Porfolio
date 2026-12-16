@@ -1,5 +1,7 @@
 # Satheesh PK - Portfolio
 
+**Live site: https://satheesh-pk-2002.github.io/Portfolio/**
+
 Personal portfolio: Senior Analyst, Finance - Power BI, data modelling and AI automation.
 
 Static multi-page site, no build step:
@@ -13,8 +15,12 @@ Static multi-page site, no build step:
 
 Built with HTML and Tailwind CSS (CDN). The sample dashboards are personal sample work, not employer work.
 
-## Publish with GitHub Pages
-Settings -> Pages -> Build and deployment -> Deploy from a branch -> `main` / `(root)` -> Save.
-The site appears at `https://satheesh-pk-2002.github.io/Portfolio/` within a minute or two.
+## Publishing
+GitHub Pages serves the `main` branch from the repo root (Settings -> Pages -> Deploy from a branch -> `main` / `(root)`).
+Every push to `main` redeploys the site automatically, usually within a minute or two.
+If a change doesn't show up, hard-refresh the browser (Ctrl + F5).
 
-The `og:image` in `index.html` is an absolute URL on that address. If the repo is renamed, update it.
+The site address comes from the repo name. The repo was renamed from `Porfolio` to `Portfolio`, so the old
+`https://satheesh-pk-2002.github.io/Porfolio/` address no longer works. GitHub does not redirect Pages sites after a rename.
+
+The `og:image` (link-preview image) in `index.html` is an absolute URL on the live address. Update it if the repo is ever renamed again.
