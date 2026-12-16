@@ -2,7 +2,7 @@
 (() => {
   const pages = [["index.html", "Home"], ["experience.html", "Experience"], ["projects.html", "Projects"]];
   const here = location.pathname.split("/").pop() || "index.html";
-  // Clean URLs online (".../Portfolio/" not ".../index.html"); local file previews still need the real file name.
+  // Clean URLs online ("github.io/" not "github.io/index.html"); local file previews still need the real file name.
   const home = location.protocol === "file:" ? "index.html" : "./";
   const hrefFor = (page) => (page === "index.html" ? home : page);
   const links = pages.map(([page, label]) =>
