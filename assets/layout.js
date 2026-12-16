@@ -2,17 +2,20 @@
 (() => {
   const pages = [["index.html", "Home"], ["experience.html", "Experience"], ["projects.html", "Projects"]];
   const here = location.pathname.split("/").pop() || "index.html";
-  const links = pages.map(([href, label]) =>
-    `<li><a class="nav-link${href === here ? " active" : ""}" href="${href}"${href === here ? ' aria-current="page"' : ""}>${label}</a></li>`).join("");
+  // Clean URLs online (".../Portfolio/" not ".../index.html"); local file previews still need the real file name.
+  const home = location.protocol === "file:" ? "index.html" : "./";
+  const hrefFor = (page) => (page === "index.html" ? home : page);
+  const links = pages.map(([page, label]) =>
+    `<li><a class="nav-link${page === here ? " active" : ""}" href="${hrefFor(page)}"${page === here ? ' aria-current="page"' : ""}>${label}</a></li>`).join("");
 
   document.getElementById("site-header").outerHTML = `
   <header class="site-header sticky top-0">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3" aria-label="Main">
-      <a href="index.html" class="text-lg font-extrabold tracking-tight text-white">Satheesh<span class="text-brand">.</span>PK</a>
+      <a href="${home}" class="text-lg font-extrabold tracking-tight text-white">Satheesh<span class="text-brand">.</span>PK</a>
       <button id="menu-btn" class="rounded-lg border border-line px-3 py-1.5 text-sm md:hidden" aria-expanded="false" aria-controls="menu">Menu</button>
       <ul id="menu" class="hidden items-center gap-1 text-sm font-medium md:flex">
         ${links}
-        <li><a class="nav-link nav-cta" href="index.html#contact">Contact</a></li>
+        <li><a class="nav-link nav-cta" href="${home}#contact">Contact</a></li>
       </ul>
     </nav>
   </header>`;
